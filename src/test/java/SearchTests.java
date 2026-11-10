@@ -11,8 +11,6 @@ import static com.codeborne.selenide.Selenide.open;
 public class SearchTests {
 
     static {
-        // Google РѕРїСЂРµРґРµР»СЏРµС‚ Selenium РїРѕ РїСЂРёР·РЅР°РєР°Рј Р°РІС‚РѕРјР°С‚РёР·Р°С†РёРё Рё РїРѕРєР°Р·С‹РІР°РµС‚ РєР°РїС‡Сѓ.
-        // Р­С‚Рё РЅР°СЃС‚СЂРѕР№РєРё СѓР±РёСЂР°СЋС‚ Р·Р°РјРµС‚РЅС‹Рµ РїСЂРёР·РЅР°РєРё, Рё РІС‹РґР°С‡Р° РѕС‚РєСЂС‹РІР°РµС‚СЃСЏ РєР°Рє Сѓ РѕР±С‹С‡РЅРѕРіРѕ РїРѕР»СЊР·РѕРІР°С‚РµР»СЏ.
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--disable-blink-features=AutomationControlled");
         options.setExperimentalOption("excludeSwitches", new String[]{"enable-automation"});
