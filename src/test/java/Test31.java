@@ -8,7 +8,7 @@ import static com.codeborne.selenide.Condition.text;
 import static com.codeborne.selenide.Selenide.$;
 import static com.codeborne.selenide.Selenide.open;
 
-public class Test31 {
+public class Test31  {
 
     static {
         ChromeOptions options = new ChromeOptions();
