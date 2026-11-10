@@ -24,7 +24,7 @@ public class Test31 {
     void successfulSearchTestGoogle() {
         open("https://www.google.com/");
 
-        $("[name=q]").setValue("selenide").pressEnter();
+        $("[name=q]").setValue(iselenide").pressEnter();
 
         $("[id=search]").shouldHave(text("selenide.org"), Duration.ofSeconds(30));
     }
